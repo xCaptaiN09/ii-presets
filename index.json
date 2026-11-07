@@ -1,0 +1,20 @@
+{
+    "schema": 1,
+    "author": "xCaptaiN09",
+    "presets": [
+        {
+            "id": "darq-minimal",
+            "name": "Darq Minimal",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 31,
+            "path": "presets/darq-minimal",
+            "wallpaper": "presets/darq-minimal/wallpaper.png",
+            "banner": "presets/darq-minimal/banner.jpg",
+            "screenshots": [
+                "presets/darq-minimal/screenshots/1-c8dfe833.png",
+                "presets/darq-minimal/screenshots/2-f504046f.png"
+            ]
+        }
+    ]
+}

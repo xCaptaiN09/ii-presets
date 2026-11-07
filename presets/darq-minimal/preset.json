@@ -1,0 +1,22 @@
+{
+    "schema": 1,
+    "name": "Darq Minimal",
+    "author": "xCaptaiN09",
+    "description": "",
+    "version": "1.0.0",
+    "configVersion": 31,
+    "config": "config.json",
+    "screenshots": [
+        "screenshots/1-c8dfe833.png",
+        "screenshots/2-f504046f.png"
+    ],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-11-07",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.png",
+    "banner": "banner.jpg"
+}
