@@ -5,6 +5,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 ## Available Presets
 
 - **Darq Minimal** (`darq-minimal`, v1.0.0)
+- **Xpressive** (`xpressive`, v1.0.0)
 
 ## How to Install
 

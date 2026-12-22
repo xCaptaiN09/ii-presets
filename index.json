@@ -14,6 +14,22 @@
             "screenshots": [
                 "presets/darq-minimal/screenshots/1-c8dfe833.png",
                 "presets/darq-minimal/screenshots/2-f504046f.png"
+            ],
+            "updatedAt": "2026-11-07T09:17:12Z"
+        },
+        {
+            "id": "xpressive",
+            "name": "Xpressive",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 35,
+            "path": "presets/xpressive",
+            "updatedAt": "2026-12-22T05:22:27Z",
+            "wallpaper": "presets/xpressive/wallpaper.jpeg",
+            "banner": "presets/xpressive/banner.jpg",
+            "screenshots": [
+                "presets/xpressive/screenshots/1-2809e609.png",
+                "presets/xpressive/screenshots/2-9d8bd74b.png"
             ]
         }
     ]

@@ -1,0 +1,22 @@
+{
+    "schema": 1,
+    "name": "Xpressive",
+    "author": "xCaptaiN09",
+    "description": "",
+    "version": "1.0.0",
+    "configVersion": 35,
+    "config": "config.json",
+    "screenshots": [
+        "screenshots/1-2809e609.png",
+        "screenshots/2-9d8bd74b.png"
+    ],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-12-22",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.jpeg",
+    "banner": "banner.jpg"
+}
